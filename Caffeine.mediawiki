@@ -1,0 +1,42 @@
+'''Caffeine''' is a status effect inflicted by either drinking a coffee bottle or eating tiramisu. When applied, the chance that a player's exhaustion level increases when doing exhausting actions, such as sprinting or regenerating health, is decreased. This effectively increases how long a player's food lasts.
+
+The chance of exhaustion still applying with or without the effect is shown in the table below:
+
+{|
+| Potency
+| Chance of Exhaustion
+| Effective Multiplier*
+|-
+| None
+| 100%
+| 1x
+|-
+| I
+| 66.67%
+| 1.5x
+|-
+| II
+| 50%
+| 2x
+|-
+| III
+| 40%
+| 2.5x
+|}
+
+<nowiki>*</nowiki> In the long run, this is effectively how long a player's food will last with the effect.
+
+== Causes ==
+{|
+| Source
+| Potency
+| Duration
+|-
+| Coffee Bottle
+| I
+| 3:00
+|-
+| Tiramisu
+| II
+| 0:30
+|}

@@ -14,10 +14,11 @@ Flowering coffee shrubs can be harvested by destroying or interacting with them 
 Ground coffee blocks are also affected by gravity, similar to sand and gravel.
 
 == Coffee Berry Crate ==
-
-'''Coffee berry crates''' are decorative blocks available as compatibility when Farmer's Delight is installed. They can be crafted from nine coffee berries, and crafted back into their ingredients.
+'''Coffee berry crates''' are decorative blocks available as compatibility when [https://github.com/newhoryzon/farmers-delight-fabric Farmer's Delight] is installed. They can be crafted from nine coffee berries, and crafted back into their ingredients.
 
 == Coffee Cauldrons ==
+: Main article: [[Coffee Brewing]]
+
 '''Ground coffee and coffee cauldrons''' are cauldrons that contain either ground coffee and water or coffee, respectively. They are used mainly in brewing coffee, but coffee cauldrons can also be used as storage.
 
 A ground coffee cauldron is a result of adding ground coffee to a water cauldron. If the cauldron is above a lit campfire or stove (Farmer's Delight), it will begin to bubble. After 10 seconds, the mixture will finish brewing and produce coffee.

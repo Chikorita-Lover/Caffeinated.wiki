@@ -1,6 +1,6 @@
 '''Coffee brewing''' is a new mechanic and system in Caffeinated used to obtain [[Items#Coffee Bottle|coffee]] and all items crafted from it. Brewing can be completed in one of two ways:
 
-# Brewing in a cauldron over a campfire (or stove if Farmer's Delight is installed)
+# Brewing in a cauldron over a campfire (or stove if [https://github.com/newhoryzon/farmers-delight-fabric Farmer's Delight] is installed)
 # Cooking in a cooking pot over a stove (if Farmer's Delight is installed)
 
 Brewing in a cauldron is the cheapest option in terms of ground coffee required: one ground coffee can be used to brew up to three coffee bottles. In addition, brewing in a cauldron rewards a unique advancement. Cooking in a cooking pot can be automated and rewards experience, but only one coffee bottle can be brewed per ground coffee. Whichever method a player chooses depends on their preferences.
@@ -28,7 +28,7 @@ In order to brew coffee, the following items in the table below are required:
 | Used to pick up the coffee after the brewing is complete.
 |}
 
-To begin, a cauldron must be placed directly over a lit campfire. Any type of campfire can be used, such as a soul campfire. A stove may be used instead if Farmer's Delight is installed.
+To begin, a cauldron must be placed directly over a lit campfire. Any type of campfire can be used, such as a soul campfire. A stove may be used instead if [https://github.com/newhoryzon/farmers-delight-fabric Farmer's Delight] is installed.
 
 After the cauldron and heat source are placed, water and ground coffee must be added to the cauldron. The water is added first, either with a water bucket or water bottles. After any amount of water is added, ground coffee can be added by interacting with the cauldron to create a [[Blocks#Coffee Cauldrons|ground coffee cauldron]].
 
